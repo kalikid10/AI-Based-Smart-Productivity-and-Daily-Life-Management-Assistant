@@ -2,11 +2,11 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-from task_manager import add_task, get_tasks, complete_task
-from expense_tracker import add_expense, get_expenses
-from habit_tracker import add_habit, get_habits
-from mood_analysis import save_mood
-from recommendation import ...
+from modules.task_manager import add_task, get_tasks, complete_task
+from modules.expense_tracker import add_expense, get_expenses
+from modules.habit_tracker import add_habit, get_habits
+from modules.mood_analysis import save_mood
+from modules.recommendation import get_ai_recommendation
 
 st.set_page_config(page_title="AI Productivity Assistant", layout="wide")
 
