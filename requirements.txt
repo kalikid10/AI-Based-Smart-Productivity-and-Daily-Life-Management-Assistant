@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+transformers
+torch
+scikit-learn
+apscheduler
+textblob
